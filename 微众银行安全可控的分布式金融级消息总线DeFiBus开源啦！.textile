@@ -1,0 +1,21 @@
+    2019年11月2日，2019中国开源年会在上海拉开帷幕。国际顶级基金会及社区代表、国内外开源软硬件项目主要成员、开源社区维护及贡献者等1600余位嘉宾出席本次大会。大会宣布支撑微众银行分布式架构基础的分布式消息总线DeFiBus正式对外开源。
+!https://mmbiz.qpic.cn/mmbiz/7WQYgyXTu4Yu4KZKkaJ3oD2W8rmtEWnglr7NkricPe5AmLIT7DSKtIOUeibhiaibYzU6m7pAStickicz7JxLJLJRJh6A/640?wx_fmt=other&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1!
+DeFiBus的缘起
+    作为国内首家互联网银行，微众银行在金融领域积累了丰富的实战经验，深谙金融系统面临的诸多难题。总体而言，现阶段，企业服务总线尚无法应对多中心分布式架构下的大型服务调用挑战。具体表现在，随着业务的增长，分布式系统服务数量骤增，系统间调用关系多样化、复杂化，服务治理更加复杂；服务和DCN数量不断增长，单集群、单节点容量有限的情况下，扩容操作变得更加频繁，对扩容的业务无损要求高；系统容灾能力弱，切换复杂，对机器故障的业务无损要求高等等，不一而足。
+DeFiBus是什么
+    DeFiBus是Decentralized Financial Message Bus（分布式金融级消息总线）的简称。DeFiBus完全基于开源软件自主研发，历经几年的打磨及生产检验，满足金融领域对大型分布式系统调用的更高要求。DeFiBus具有支持多样化业务调用方式，满足联机、批量、大数据处理等场景，多中心多活的容灾能力和更高的机器利用率，灵活、平滑的升级和扩容方式、容量无上限，全流程服务治理及工具支持，对应用、总线本身及网络故障实现自动快速隔离，毫秒级延迟、亿级消息处理能力等技术优势，全方位助力金融企业应对挑战。
+!https://mmbiz.qpic.cn/mmbiz/7WQYgyXTu4Yu4KZKkaJ3oD2W8rmtEWngr7ajsEFXJMjEyMzxtZP5SWVCq7jYmYSyMrDPsFAbuF3G7Su1cDDhmQ/640?wx_fmt=other&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1!
+基于DeFiBus的分布式架构
+    微众独创以客户为单位的分布式DCN架构，服务于亿级客户的业务需求，可以方便快速的进行横向和纵向的扩容，分布式架构示意如下：
+!https://mmbiz.qpic.cn/mmbiz/7WQYgyXTu4Yu4KZKkaJ3oD2W8rmtEWng2CLickNaqeS4wniaORNPLMDndicVN0fv3CAlVcQLT4Y1aiauvMA4slVvRg/640?wx_fmt=other&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1!
+!https://mmbiz.qpic.cn/mmbiz/7WQYgyXTu4Yu4KZKkaJ3oD2W8rmtEWngaB6DObibM0UsCokIkdPiamKXY0EEWxdDLyfTfgQU7sML7SjNY05ibxlicg/640?wx_fmt=other&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1!
+
+DeFiBus的六大创新点
+!https://mmbiz.qpic.cn/mmbiz/7WQYgyXTu4Yu4KZKkaJ3oD2W8rmtEWngbExuaNvKYESBRPWcXEmgiaoKBfdWdXCHe3iaia9v8PotOhqrcGMSYshbw/640?wx_fmt=other&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1!
+!https://mmbiz.qpic.cn/mmbiz/7WQYgyXTu4Yu4KZKkaJ3oD2W8rmtEWngoHkWCibymraL34m9xN05xiag5xhnu2bhXTbzx8abEoKJCkibxkQRD5FiaA/640?wx_fmt=other&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1!
+!https://mmbiz.qpic.cn/mmbiz/7WQYgyXTu4Yu4KZKkaJ3oD2W8rmtEWng5ZFcWZa7V0SpHTvR0K6BcHtWI7DouiacZ6AVkibHEzUdCBfZlSLRVo1Q/640?wx_fmt=other&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1!
+!https://mmbiz.qpic.cn/mmbiz/7WQYgyXTu4Yu4KZKkaJ3oD2W8rmtEWngWYha8aXdeWZgBbk2xdqOBla8MyW8NpTheJAu1icXVMVAnBABOoYoHVA/640?wx_fmt=other&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1!
+!https://mmbiz.qpic.cn/mmbiz/7WQYgyXTu4Yu4KZKkaJ3oD2W8rmtEWngtCicSyrK6asptbNI3BJS63cc9uMZh7w6b3X3uZoH19M68GWeHeN9quw/640?wx_fmt=other&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1!
+!https://mmbiz.qpic.cn/mmbiz/7WQYgyXTu4Yu4KZKkaJ3oD2W8rmtEWng1CrS4uyCc6F3SMfMekMXz4Z9QjB40LUDLCjwDdfLUHIqmVyTKI4Afw/640?wx_fmt=other&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1!
+
+    目前DeFiBus已在github上开源，欢迎使用和参与到开发中来，如果在使用DeFiBus中遇到了问题，或者对DeFiBus的改进有任何的想法，欢迎在扫码入群互动交流或者在github上提交issue，我们期待你的参与！
