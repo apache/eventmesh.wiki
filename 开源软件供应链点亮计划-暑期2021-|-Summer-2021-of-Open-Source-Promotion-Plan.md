@@ -5,9 +5,23 @@
 * 项目技能要求：docker/git/gradle/shell/java/spring
 * 可参考issue：https://github.com/apache/incubator-eventmesh/issues/323
 
-### 项目2：支持OpenSchema
-* 项目描述：
+### 项目2：集成OpenSchema
+* 项目描述：集成OpenSchema，支持schema注册
 * 项目难度：中
-* 项目产出物：
-* 项目技能要求：
-* 可参考issue：https://github.com/openmessaging/openschema/issues/1
+* 项目产出物：集成OpenSchema的代码
+* 项目技能要求：java
+* 可参考issue：https://github.com/apache/incubator-eventmesh/issues/339
+
+### 项目3：集成OpenTelemetry
+* 项目描述：eventmesh的可观测性集成
+* 项目难度：中
+* 项目产出物：集成OpenTelemetry的代码
+* 项目技能要求：java
+* 可参考issue：https://github.com/apache/incubator-eventmesh/issues/340
+
+### 项目4：优化Lightweight EventMesh SDKs
+* 项目描述：优化轻量化sdk，支持cloudevents，event streaming等
+* 项目难度：高
+* 项目产出物：轻量化的sdk的代码，支持cloudevents，event streaming, event binder等
+* 项目技能要求：java，cloudevents, spring-cloud-stream, spring-cloud-function
+* 可参考issue：https://github.com/apache/incubator-eventmesh/issues/274
