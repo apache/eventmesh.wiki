@@ -1,0 +1,2 @@
+## Meeting Arrangement
+Dear eventmesh project SOC participants, we’ll get the SOC online meeting kick off for discussing the development progress and problems of the project. The meeting will be held every Friday afternoon, the address and the summary of the meeting will be written below. We are looking forward to your participation.
