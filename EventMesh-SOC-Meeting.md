@@ -23,3 +23,23 @@ Chen Zepeng;
 Liu Xiaoyang;
 Zhou Junjie
 
+### Agenda(30-60 mins)
+
+1. Self-introduction
+2. Modules of project simple introduction
+3. Students Q&A
+
+### Summary
+
+1.Make a brief self-introduction to get to know each other
+2.Get to know **what is eventmesh** with **read.me** under github project root menu
+3.Introduct each module under the eventmesh
+4.Take a look of eventmesh protocol
+
+### Q&A
+1. How to quickly learn about EventMesh?
+you can build the project locally and use tcp or http pub/sub demo to get familiar with the project module, then you can use debug mode to tracing the code.
+
+2.
+
+3. 
