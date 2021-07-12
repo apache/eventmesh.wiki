@@ -12,3 +12,14 @@ Dear eventmesh project SOC participants, we’ll get the SOC online meeting kick
 **Meeting ID**: 320657600
 
 ### participants list 
+
+developers of eventmesh community;
+
+**Students:**
+
+Chen Chuanghui;
+Su Yurong;
+Chen Zepeng;
+Liu Xiaoyang;
+Zhou Junjie
+
