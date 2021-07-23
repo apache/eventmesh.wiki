@@ -41,3 +41,51 @@ Zhou Junjie
 
     you can build the project locally refering to the quick start guide and use tcp or http pub/sub demo to get familiar with the project module, then you can use debug mode to tracing the code.
 
+
+## Meeting(#2)-20210716
+
+**Time**: 2021/07/16, 17:00-18:00
+
+**Hostess**: Xue Weiming
+ 
+**Meeting Address**: [meeting for soc](https://meeting.tencent.com/s/mjkTAj0RFoyJ) (Tencent Meeting)
+
+**Meeting ID**: 174446373
+
+### participants list 
+
+developers of eventmesh community;
+
+**Students:**
+
+Chen Chuanghui;
+Su Yurong;
+Chen Zepeng;
+Liu Xiaoyang;
+Zhou Junjie
+Mao Yuzhou
+
+### Agenda(30-60 mins)
+
+1. Project progress report and communication
+2. Students Q&A
+
+### Summary
+
+**Zhou Junjie**
+
+1.get eventmesh-runtime module started but can't pub/sub event via eventmesh, due to rocketmq topic problems .
+
+2.Responsible for this [issue](https://github.com/apache/incubator-eventmesh/issues/339) development
+
+**Chen Chuanghui**
+
+1.Get to know **what is eventmesh** with **read.me** under github project root menu
+2.Introduct each module under the eventmesh
+4.Take a look of eventmesh protocol
+
+### Q&A
+
+None
+
+
