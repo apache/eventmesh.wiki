@@ -41,6 +41,3 @@ Zhou Junjie
 
     you can build the project locally refering to the quick start guide and use tcp or http pub/sub demo to get familiar with the project module, then you can use debug mode to tracing the code.
 
-2.
-
-3. 
