@@ -74,15 +74,33 @@ Mao Yuzhou
 
 **Zhou Junjie**
 
-1.get eventmesh-runtime module started but can't pub/sub event via eventmesh, due to rocketmq topic problems .
+1.Get eventmesh-runtime module started but can't pub/sub event via eventmesh, due to rocketmq topic problems .
 
 2.Responsible for this [issue](https://github.com/apache/incubator-eventmesh/issues/339) development
 
 **Chen Chuanghui**
 
-1.Get to know **what is eventmesh** with **read.me** under github project root menu
-2.Introduct each module under the eventmesh
-4.Take a look of eventmesh protocol
+1.Get familiar with eventmesh startup process, and improve startup document
+
+2.Responsible for this [issue](https://github.com/apache/incubator-eventmesh/issues/323) development
+
+**Chen Zepeng**
+
+1.Get familiar with OpenTelemetry project, understand code structure
+
+2.Responsible for this [issue](https://github.com/apache/incubator-eventmesh/issues/340) development
+
+**Liu Xiaoyang**
+
+1.develop the eventmesh website with docusaurus framework
+
+2.try to automatic deploy the website after submit the code
+
+**Mao Yuzhou**
+
+1.Submit a detailed design document for cloudEvents integration
+
+2.Responsible for this [issue](https://github.com/apache/incubator-eventmesh/issues/274) development
 
 ### Q&A
 
