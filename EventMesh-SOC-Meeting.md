@@ -136,9 +136,7 @@ Zhou Junjie
 
 **Zhou Junjie**
 
-1.Get eventmesh-runtime module started but can't pub/sub event via eventmesh, due to rocketmq topic problems .
-
-2.Responsible for this [issue](https://github.com/apache/incubator-eventmesh/issues/339) development
+1.Responsible for this [issue](https://github.com/apache/incubator-eventmesh/issues/339) development
 
 **Chen Chuanghui**
 
