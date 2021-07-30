@@ -142,27 +142,23 @@ Zhou Junjie
 
 **Chen Chuanghui**
 
-1.Get familiar with eventmesh startup process, and improve startup document
+1.Get start write startup document, submit three documents next week
 
 2.Responsible for this [issue](https://github.com/apache/incubator-eventmesh/issues/323) development
 
+3.Get start video recording for eventmesh quickstart
+
 **Chen Zepeng**
 
-1.Get familiar with OpenTelemetry project, understand code structure
+1.Get start integrating OpenTelemetry code
 
 2.Responsible for this [issue](https://github.com/apache/incubator-eventmesh/issues/340) development
 
+3.Run the http metrics demo, export to Prometheus
+
 **Liu Xiaoyang**
 
-1.develop the eventmesh website with docusaurus framework
-
-2.try to automatic deploy the website after submit the code
-
-**Mao Yuzhou**
-
-1.Submit a detailed design document for cloudEvents integration
-
-2.Responsible for this [issue](https://github.com/apache/incubator-eventmesh/issues/274) development
+1.the website is online, next step is to migrate the documents
 
 ### Q&A
 
