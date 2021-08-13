@@ -162,4 +162,104 @@ Zhou Junjie
 
 None
 
+## Meeting(#4)-20210730
+
+**Time**: 2021/07/30, 17:00-18:00
+
+**Hostess**: Xue Weiming
+ 
+**Meeting Address**: [meeting for soc](https://meeting.tencent.com/s/E5Px5CeLdcOn) (Tencent Meeting)
+
+**Meeting ID**: 735293638
+
+### participants list 
+
+developers of eventmesh community;
+
+**Students:**
+
+Chen Chuanghui;
+Chen Zepeng;
+Zhou Junjie
+
+### Agenda(30-60 mins)
+
+1. Project progress report and communication
+2. Students Q&A
+
+### Summary
+
+**Zhou Junjie**
+
+1.Responsible for this [issue](https://github.com/apache/incubator-eventmesh/issues/339) development
+
+2.Split the issue and start following up
+
+**Chen Chuanghui**
+
+1.Responsible for this [issue](https://github.com/apache/incubator-eventmesh/issues/323) development
+
+2.Video is recorded for eventmesh quickstart
+
+**Chen Zepeng**
+
+1.Submit the pr for otel metrics integration
+
+2.Responsible for this [issue](https://github.com/apache/incubator-eventmesh/issues/340) development
+
+### Q&A
+
+1.Otel TCP metrics configuration files loader question
+
+2.Docker images problem for eventmesh running
+
+## Meeting(#5)-20210806
+
+**Time**: 2021/08/06, 17:00-18:00
+
+**Hostess**: Xue Weiming
+ 
+**Meeting Address**: [meeting for soc](https://meeting.tencent.com/s/xO9wCZuPLHlc) (Tencent Meeting)
+
+**Meeting ID**: 569479801
+
+### participants list 
+
+developers of eventmesh community;
+
+**Students:**
+
+Chen Zepeng;
+Liu Xiaoyang
+
+### Agenda(30-60 mins)
+
+1. Project progress report and communication
+2. Students Q&A
+
+### Summary
+
+**Zhou Junjie**
+
+1.Responsible for this [issue](https://github.com/apache/incubator-eventmesh/issues/339) development
+
+2.Finalize the overall design, some issues have been in communication.The next step is to start coding, writing the parts that are ok first.
+
+**Chen Chuanghui**
+
+1.Responsible for this [issue](https://github.com/apache/incubator-eventmesh/issues/323) development
+
+2.Focus on video noise reduction and captioning.Next step, will upload the English and Chinese documents to Github.
+
+**Chen Zepeng**
+
+1.Submit the pr for otel metrics integration(http/tcp)
+
+2.Responsible for this [issue](https://github.com/apache/incubator-eventmesh/issues/340) development
+
+### Q&A
+
+None
+
+
 
